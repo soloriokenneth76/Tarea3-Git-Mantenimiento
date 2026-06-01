@@ -7,7 +7,7 @@ def multiplicacion(a: float, b: float) -> float:
 def divicion(a: float, b: float) -> float:
     return a / b
 
-if __name__ == "__name__":
+if __name__ == "__main__":
     print("-- Calculadora V1.0 --")
     num1 = float(input("Primer numero: "))
     num2 = float(input("Segundo numero: "))
